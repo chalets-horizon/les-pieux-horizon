@@ -14,7 +14,7 @@
       '.lph-wa-fab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}' +
       '.lph-wa-fab:focus-visible{outline:3px solid #0D1A12;outline-offset:3px}' +
       '@media (max-width:640px){.lph-wa-fab{left:16px;bottom:16px;width:52px;padding:0;justify-content:center}.lph-wa-fab span{display:none}}' +
-      '.lph-wa-inline{margin-left:10px}' +
+      '.lph-wa-inline{margin-left:0 !important}' +
       '@media print{.lph-wa-fab{display:none}}';
     document.head.appendChild(s);
   }
@@ -26,17 +26,4 @@
     document.body.appendChild(a);
   }
   function inline() {
-    var links = document.querySelectorAll('a[href^="tel:0423330323"].btn-ghost, a[href^="tel:0423330323"].cta-phone, a[href^="tel:0423330323"].q-btn');
-    for (var i = 0; i < links.length; i++) {
-      var t = links[i];
-      if (t.nextElementSibling && t.nextElementSibling.classList.contains('lph-wa-inline')) continue;
-      var w = t.cloneNode(false);
-      w.href = URL; w.target = '_blank'; w.rel = 'noopener';
-      w.classList.add('lph-wa-inline');
-      w.textContent = t.classList.contains('cta-phone') ? 'WhatsApp' : 'Écrire sur WhatsApp';
-      t.parentNode.insertBefore(w, t.nextSibling);
-    }
-  }
-  function go() { try { css(); fab(); inline(); } catch (e) {} }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
-})();
+    var links =
