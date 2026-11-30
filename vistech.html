@@ -31,10 +31,10 @@
   <title>Fondations Vistech — Installateur exclusif 38, 73, 74 | Les Pieux Horizon</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-    :root{--bg: #EDF1EA;--bg-2: #E2E9DE;--text: #17251C;--muted: #56685A;--green:#1B5E3B;--green-dark:#134A2D;--border:rgba(26,46,31,0.08)}
+    :root{--bg: #FFFFFF;--bg-2: #F2EFED;--text: #222423;--muted: #5E5F5B;--green:#017223;--green-dark:#015a1b;--border:rgba(34,36,35,0.08)}
     body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
     nav{display:flex;align-items:center;justify-content:space-between;padding:0;border-bottom:0.5px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:100}
     .nav-links{display:flex;gap:32px}
@@ -47,27 +47,27 @@
     .hero-wrap{background:var(--bg-2);border-bottom:0.5px solid var(--border)}
     .hero{padding:80px 48px 60px;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
     .hero-tag{display:inline-block;font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--green);border:0.5px solid var(--green);padding:5px 14px;border-radius:2px;margin-bottom:24px}
-    .hero-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,4vw,56px);font-weight: 600; letter-spacing: -0.02em;line-height:1.1;color:var(--text);margin-bottom:20px}
+    .hero-title{font-family:'Rubik',sans-serif;font-size:clamp(36px,4vw,56px);font-weight: 600; letter-spacing: -0.02em;line-height:1.1;color:var(--text);margin-bottom:20px}
     .hero-title em{font-style:italic;color:var(--green)}
     .hero-sub{font-size:17px;color:var(--muted);line-height:1.7;margin-bottom:28px}
-    .hero-badge{display:block;background:rgba(27,94,59,0.15);border:0.5px solid var(--green);padding:10px 16px;border-radius:2px;font-size:13px;color:var(--green);font-weight:700;margin-bottom:10px}
+    .hero-badge{display:block;background:rgba(1,114,35,0.15);border:0.5px solid var(--green);padding:10px 16px;border-radius:2px;font-size:13px;color:var(--green);font-weight:700;margin-bottom:10px}
     .hero-visual{background:var(--bg);border:0.5px solid var(--border);border-radius:4px;padding:40px}
     .hero-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
     .hero-stat{text-align:center;padding:20px;background:var(--bg-2);border-radius:2px;border:0.5px solid var(--border)}
     .hero-stat-val{font-size:28px;font-weight:900;color:var(--text);line-height:1}
     .hero-stat-label{font-size:12px;color:var(--muted);margin-top:6px;letter-spacing:0.05em}
     .btn-primary{background:var(--green);color:white;border:none;padding:14px 28px;font-family:'Inter',sans-serif;font-size:15px;font-weight:700;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block;margin-right:12px;margin-top:16px}
-    .btn-ghost{background:transparent;color:var(--text);border:0.5px solid rgba(26,46,31,0.2);padding:14px 28px;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block;margin-top:16px}
+    .btn-ghost{background:transparent;color:var(--text);border:0.5px solid rgba(34,36,35,0.2);padding:14px 28px;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block;margin-top:16px}
     .section{padding:80px 48px}
     .section.dark{background:var(--bg-2)}
     .section-inner{max-width:1200px;margin:0 auto}
     .section-label{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--green);margin-bottom:16px}
-    .section-title{font-family:'Space Grotesk',sans-serif;font-size:38px;color:var(--text);margin-bottom:16px;line-height:1.2}
+    .section-title{font-family:'Rubik',sans-serif;font-size:38px;color:var(--text);margin-bottom:16px;line-height:1.2}
     .section-sub{font-size:16px;color:var(--muted);margin-bottom:48px;max-width:600px;line-height:1.7}
     .distingo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
     .distingo-card{padding:28px;border-radius:2px}
-    .distingo-card.w{background:rgba(255,255,255,0.03);border:0.5px solid rgba(26,46,31,0.1)}
-    .distingo-card.v{background:rgba(27,94,59,0.1);border:1.5px solid var(--green)}
+    .distingo-card.w{background:rgba(255,255,255,0.03);border:0.5px solid rgba(34,36,35,0.1)}
+    .distingo-card.v{background:rgba(1,114,35,0.1);border:1.5px solid var(--green)}
     .d-label{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:12px;font-weight:700}
     .distingo-card.w .d-label{color:var(--muted)}
     .distingo-card.v .d-label{color:var(--green)}
@@ -92,17 +92,17 @@
     .process-num{width:56px;height:56px;border-radius:50%;background:var(--green);color:white;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;position:relative;z-index:1}
     .process-title{font-size:15px;font-weight:700;color:var(--text);margin-bottom:8px}
     .process-desc{font-size:13px;color:var(--muted);line-height:1.6}
-    .zone-block{background:rgba(27,94,59,0.08);border:0.5px solid rgba(27,94,59,0.3);border-radius:4px;padding:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;margin-top:48px}
+    .zone-block{background:rgba(1,114,35,0.08);border:0.5px solid rgba(1,114,35,0.3);border-radius:4px;padding:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;margin-top:48px}
     .depts{display:flex;flex-wrap:wrap;gap:8px}
-    .dept{background:rgba(27,94,59,0.15);border:0.5px solid var(--green);color:var(--green);padding:6px 14px;font-size:13px;font-weight:700;border-radius:2px}
+    .dept{background:rgba(1,114,35,0.15);border:0.5px solid var(--green);color:var(--green);padding:6px 14px;font-size:13px;font-weight:700;border-radius:2px}
     .cta-section{padding:100px 48px;text-align:center;border-top:0.5px solid var(--border)}
-    .cta-title{font-family:'Space Grotesk',sans-serif;font-size:48px;color:var(--text);margin-bottom:16px}
+    .cta-title{font-family:'Rubik',sans-serif;font-size:48px;color:var(--text);margin-bottom:16px}
     .cta-sub{font-size:17px;color:var(--muted);margin-bottom:36px}
     .cta-phone{font-size:24px;font-weight:900;color:var(--green);letter-spacing:0.05em;margin-top:24px;display:block;text-decoration:none}
-    footer{padding:28px 48px;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid rgba(26,46,31,0.05);flex-wrap:wrap;gap:12px}
+    footer{padding:28px 48px;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid rgba(34,36,35,0.05);flex-wrap:wrap;gap:12px}
     .footer-links{display:flex;gap:24px}
-    .footer-links a{font-size:12px;color:rgba(138,158,138,0.6);text-decoration:none}
-    .footer-copy{font-size:12px;color:rgba(138,158,138,0.4)}
+    .footer-links a{font-size:12px;color:rgba(94,95,91,0.6);text-decoration:none}
+    .footer-copy{font-size:12px;color:rgba(94,95,91,0.4)}
     @media(max-width:768px){
       nav,.breadcrumb,.section{padding-left:20px;padding-right:20px}
       .hero{grid-template-columns:1fr;padding:48px 20px;gap:40px}
@@ -113,7 +113,7 @@
   
     nav { display:flex; align-items:center; padding:0; border-bottom:0.5px solid var(--border); position:sticky; top:0; background:var(--bg); z-index:100; }
     .nav-inner { display:flex; align-items:center; justify-content:space-between; width:100%; max-width:1296px; margin:0 auto; padding:20px 48px; }
-    .nav-logo { text-decoration:none; font-family:'Space Grotesk',sans-serif; font-size:22px; font-weight:600; letter-spacing:0.04em; color:var(--text); text-transform:uppercase; }
+    .nav-logo { text-decoration:none; font-family:'Rubik',sans-serif; font-size:22px; font-weight:600; letter-spacing:0.04em; color:var(--text); text-transform:uppercase; }
     .nav-links { display:flex; gap:32px; align-items:center; }
     .nav-links > a { font-size:14px; color:var(--muted); text-decoration:none; letter-spacing:0.05em; transition:color 0.2s; }
     .nav-links > a:hover { color:var(--text); }
@@ -124,12 +124,32 @@
     .nav-drop::after { content:''; position:absolute; left:0; right:0; top:100%; height:16px; }
     .nav-drop:hover .nav-drop-menu, .nav-drop.open .nav-drop-menu { display:block; }
     .nav-drop-menu a { display:block; padding:11px 20px; font-size:14px; color:var(--muted); text-decoration:none; transition:background 0.15s, color 0.15s; }
-    .nav-drop-menu a:hover { background:rgba(27,94,59,0.12); color:var(--text); }
+    .nav-drop-menu a:hover { background:rgba(1,114,35,0.12); color:var(--text); }
     .nav-drop-menu .nav-drop-divider { border:none; border-top:0.5px solid var(--border); margin:4px 0; }
     .nav-cta { background:var(--green); color:white; border:none; padding:11px 22px; font-family:'Inter',sans-serif; font-size:14px; font-weight:700; cursor:pointer; border-radius:2px; text-decoration:none; transition:background 0.2s; }
-    .nav-cta:hover { background:var(--green-dark, #134A2D); }
+    .nav-cta:hover { background:var(--green-dark, #015a1b); }
     @media(max-width:768px) { .nav-links { display:none; } .nav-inner { padding:16px 20px; } }
-  </style>
+  
+    /* ===== Charte Vistech 2026 (franchise Vistech Isère-Savoies) : beaucoup de blanc, greige #ECE9E5 / #F2EFED pour les fonds, noir chaud #222423, vert #017223 en accent seulement, Rubik en majuscules pour les titres, Inter pour le texte ===== */
+    .hero-title, .section-title, .cta-title { font-family:'Rubik',sans-serif !important; font-weight:800 !important; text-transform:uppercase; letter-spacing:0.005em !important; line-height:1.08 !important; }
+    .hero-title { font-size:clamp(30px,3.4vw,46px) !important; }
+    .section-title { font-size:clamp(26px,3vw,34px) !important; }
+    .cta-title { font-size:clamp(28px,3.4vw,40px) !important; }
+    .hero-title em { color:#017223; }
+    .hero-wrap { background:#FFFFFF; border-bottom:1px solid #ECE9E5; }
+    .section.dark { background:#F2EFED; }
+    .hero-badge { background:#F2EFED !important; border:0 !important; border-left:3px solid #017223 !important; color:#222423 !important; }
+    .hero-tag { color:#5E5F5B; border-color:#ECE9E5; }
+    .section-label { color:#017223; font-weight:700; }
+    .vtx-cobrand { display:flex; align-items:center; gap:16px; margin-bottom:26px; }
+    .vtx-cobrand img { height:84px; width:auto; display:block; }
+    @media (max-width:768px){ .vtx-cobrand img { height:64px; } }
+    .vtx-signature { font-family:'Rubik',sans-serif; font-weight:700; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#017223; }
+    .vtx-caption div:first-child { color:#fff !important; }
+    .vtx-caption div:last-child { color:rgba(255,255,255,.78) !important; }
+    .cta-section { background:#F2EFED; border-top:none; }
+    .cta-section .vtx-signature { display:block; margin-top:28px; }
+</style>
 </head>
 <body>
 
@@ -163,17 +183,18 @@
 <div class="hero-wrap">
   <div class="hero">
     <div>
+      <div class="vtx-cobrand"><img src="vistech-isere-savoies-logo.png" alt="Vistech Isère-Savoies" width="640" height="282"></div>
       <div class="hero-tag">Installateur exclusif — 38, 73, 74</div>
       <h1 class="hero-title">La fondation vissée <em>hydraulique</em> pour les structures lourdes et terrains difficiles</h1>
       <p class="hero-sub">Quand Weasyfix ne suffit plus — terrain instable, charges importantes, profondeur nécessaire supérieure à 175 cm — Vistech prend le relais. Des pieux hydrauliques de 2 m à 30 m, posés en une journée, sans béton, sans excavation.</p>
       <div class="hero-badge">✓ Installateur exclusif Vistech — Isère (38), Savoie (73), Haute-Savoie (74)</div>
-      <div class="hero-badge" style="background:rgba(27,94,59,0.06);">⚡ Weasyfix 55–175 cm · Vistech 2–30 m — toutes profondeurs couvertes</div>
+      <div class="hero-badge" style="background:rgba(1,114,35,0.06);">⚡ Weasyfix 55–175 cm · Vistech 2–30 m — toutes profondeurs couvertes</div>
       <a href="index.html#qualifier" class="btn-primary">Qualifier mon projet</a>
       <a href="tel:0423330323" class="btn-ghost">04 23 33 03 23</a>
     </div>
     <div style="position:relative;border-radius:4px;overflow:hidden;">
       <img src="vistech-machine.webp" alt="Machine hydraulique Vistech en action — pose de pieux vissés" style="width:100%;height:480px;object-fit:cover;display:block;">
-      <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(13,26,18,0.92));padding:20px 16px;">
+      <div class="vtx-caption" style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(34,36,35,0.92));padding:20px 16px;">
         <div style="font-size:13px;font-weight:700;color:var(--text);">Machine hydraulique Vistech en action</div>
         <div style="font-size:12px;color:var(--muted);">Pieux de 2 m à 30 m — posés en quelques heures, sans excavation</div>
       </div>
@@ -201,7 +222,7 @@
         <div class="d-desc">Terrain instable, profondeur importante, charges lourdes. Pieux hydrauliques galvanisés à chaud. Solution pour les cas que Weasyfix ne peut pas couvrir — y compris ERP et terrains complexes.</div>
       </div>
     </div>
-    <div style="background:rgba(27,94,59,0.06);border:0.5px solid rgba(27,94,59,0.2);border-radius:2px;padding:20px 24px;font-size:14px;color:var(--muted);line-height:1.7;">
+    <div style="background:rgba(1,114,35,0.06);border:0.5px solid rgba(1,114,35,0.2);border-radius:2px;padding:20px 24px;font-size:14px;color:var(--muted);line-height:1.7;">
       <strong style="color:var(--text);">Notre valeur ajoutée</strong> — Nous sommes la seule entreprise sur la zone 38-73-74 à maîtriser les deux systèmes. Si votre projet nécessite les deux, nous intervenons en une seule fois. Pas besoin de coordonner deux prestataires.
     </div>
   </div>
@@ -404,10 +425,11 @@
   </div>
   <a href="tel:0423330323" class="cta-phone">04 23 33 03 23</a>
   <p style="font-size:13px;color:var(--muted);margin-top:16px;">Zones 38 — 73 — 74 · L'Albenc, Isère · Réponse sous 2h</p>
+  <span class="vtx-signature">Bâtir sur du solide — depuis 1995</span>
 </section>
 
 <footer>
-  <span style="font-family:'Inter',sans-serif;font-size:16px;font-weight:900;letter-spacing:0.12em;color:rgba(26,46,31,0.4);text-transform:uppercase;">LES PIEUX HORIZON</span>
+  <span style="font-family:'Inter',sans-serif;font-size:16px;font-weight:900;letter-spacing:0.12em;color:rgba(34,36,35,0.4);text-transform:uppercase;">LES PIEUX HORIZON</span>
       </div>
       </div>
   <div class="footer-links"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
@@ -419,39 +441,39 @@
 
   <!-- MODAL FORMULAIRE CONTACT -->
   <div id="contact-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.75);backdrop-filter:blur(4px);z-index:1000;align-items:center;justify-content:center;">
-    <div style="background:#FFFFFF;border:0.5px solid rgba(26,46,31,0.12);border-radius:8px;padding:48px;max-width:480px;width:90%;position:relative;max-height:90vh;overflow-y:auto;">
+    <div style="background:#FFFFFF;border:0.5px solid rgba(34,36,35,0.12);border-radius:8px;padding:48px;max-width:480px;width:90%;position:relative;max-height:90vh;overflow-y:auto;">
       <button onclick="closeModal()" style="position:absolute;top:16px;right:16px;background:none;border:none;color:#8A9E8A;font-size:28px;cursor:pointer;line-height:1;">×</button>
 
       <!-- FORMULAIRE -->
       <div id="form-container">
-        <div style="font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:#1B5E3B;margin-bottom:12px;">Demande de devis</div>
-        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:26px;color:var(--text);margin-bottom:8px;">Vos coordonnées</h2>
+        <div style="font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:#017223;margin-bottom:12px;">Demande de devis</div>
+        <h2 style="font-family:'Rubik',sans-serif;font-size:26px;color:var(--text);margin-bottom:8px;">Vos coordonnées</h2>
         <p style="font-size:14px;color:#8A9E8A;margin-bottom:28px;line-height:1.6;">Nous revenons vers vous sous 48h.</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
           <div>
             <label style="font-size:12px;color:#8A9E8A;letter-spacing:0.05em;display:block;margin-bottom:6px;">Prénom *</label>
-            <input id="f-prenom" type="text" required placeholder="Antoine" style="width:100%;background:#F5F1E8;border:0.5px solid rgba(26,46,31,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
+            <input id="f-prenom" type="text" required placeholder="Antoine" style="width:100%;background:#F7F5F3;border:0.5px solid rgba(34,36,35,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
           </div>
           <div>
             <label style="font-size:12px;color:#8A9E8A;letter-spacing:0.05em;display:block;margin-bottom:6px;">Nom *</label>
-            <input id="f-nom" type="text" required placeholder="Dupont" style="width:100%;background:#F5F1E8;border:0.5px solid rgba(26,46,31,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
+            <input id="f-nom" type="text" required placeholder="Dupont" style="width:100%;background:#F7F5F3;border:0.5px solid rgba(34,36,35,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
           </div>
         </div>
         <div style="margin-bottom:12px;">
           <label style="font-size:12px;color:#8A9E8A;letter-spacing:0.05em;display:block;margin-bottom:6px;">Téléphone *</label>
-          <input id="f-tel" type="tel" required placeholder="06 12 34 56 78" style="width:100%;background:#F5F1E8;border:0.5px solid rgba(26,46,31,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
+          <input id="f-tel" type="tel" required placeholder="06 12 34 56 78" style="width:100%;background:#F7F5F3;border:0.5px solid rgba(34,36,35,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px;">
           <div>
             <label style="font-size:12px;color:#8A9E8A;letter-spacing:0.05em;display:block;margin-bottom:6px;">Code postal *</label>
-            <input id="f-cp" type="text" required placeholder="38000" style="width:100%;background:#F5F1E8;border:0.5px solid rgba(26,46,31,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
+            <input id="f-cp" type="text" required placeholder="38000" style="width:100%;background:#F7F5F3;border:0.5px solid rgba(34,36,35,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
           </div>
           <div>
             <label style="font-size:12px;color:#8A9E8A;letter-spacing:0.05em;display:block;margin-bottom:6px;">Email *</label>
-            <input id="f-email" type="email" required placeholder="vous@email.com" style="width:100%;background:#F5F1E8;border:0.5px solid rgba(26,46,31,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
+            <input id="f-email" type="email" required placeholder="vous@email.com" style="width:100%;background:#F7F5F3;border:0.5px solid rgba(34,36,35,0.2);border-radius:2px;padding:10px 14px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);outline:none;box-sizing:border-box;">
           </div>
         </div>
-        <button id="submit-btn" onclick="submitForm()" style="width:100%;background:#1B5E3B;color:white;border:none;padding:14px;font-family:'Inter',sans-serif;font-size:16px;font-weight:700;border-radius:2px;cursor:pointer;">Envoyer ma demande →</button>
+        <button id="submit-btn" onclick="submitForm()" style="width:100%;background:#017223;color:white;border:none;padding:14px;font-family:'Inter',sans-serif;font-size:16px;font-weight:700;border-radius:2px;cursor:pointer;">Envoyer ma demande →</button>
         <p style="font-size:12px;color:#8A9E8A;margin-top:12px;text-align:center;">Réponse sous 48h — 04 23 33 03 23</p>
       </div>
 
@@ -550,36 +572,36 @@
   </script>
 <!-- CHATBOT IA LES PIEUX HORIZON -->
 <style>
-  #lph-chat-btn { position:fixed; bottom:24px; right:24px; width:60px; height:60px; border-radius:50%; background:#1B5E3B; border:none; cursor:pointer; z-index:9000; box-shadow:0 4px 20px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; transition:transform 0.2s; }
+  #lph-chat-btn { position:fixed; bottom:24px; right:24px; width:60px; height:60px; border-radius:50%; background:#017223; border:none; cursor:pointer; z-index:9000; box-shadow:0 4px 20px rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; transition:transform 0.2s; }
   #lph-chat-btn:hover { transform:scale(1.08); }
   #lph-chat-btn svg { width:28px; height:28px; }
-  #lph-chat-teaser { position:fixed; bottom:34px; right:96px; max-width:250px; background:#fff; color:#1A2E1F; border:0.5px solid rgba(26,46,31,0.15); border-radius:12px; padding:12px 34px 12px 14px; font-size:13px; line-height:1.45; box-shadow:0 6px 24px rgba(26,46,31,0.14); z-index:9998; cursor:pointer; display:none; font-family:'Inter',system-ui,sans-serif; }
+  #lph-chat-teaser { position:fixed; bottom:34px; right:96px; max-width:250px; background:#fff; color:#222423; border:0.5px solid rgba(34,36,35,0.15); border-radius:12px; padding:12px 34px 12px 14px; font-size:13px; line-height:1.45; box-shadow:0 6px 24px rgba(34,36,35,0.14); z-index:9998; cursor:pointer; display:none; font-family:'Inter',system-ui,sans-serif; }
   #lph-chat-teaser.show { display:block; animation:lphTeaserIn .35s ease; }
-  #lph-chat-teaser b { color:#1B5E3B; }
+  #lph-chat-teaser b { color:#017223; }
   #lph-chat-teaser-x { position:absolute; top:6px; right:8px; background:none; border:none; color:#8A9E8A; font-size:18px; line-height:1; cursor:pointer; padding:2px 4px; }
   @keyframes lphTeaserIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
   @media(max-width:480px){ #lph-chat-teaser { right:88px; bottom:26px; max-width:calc(100vw - 120px); } }
-  #lph-chat-badge { position:absolute; top:-4px; right:-4px; width:14px; height:14px; background:#E24B4A; border-radius:50%; border:2px solid #EDF1EA; }
-  #lph-chat-window { position:fixed; bottom:96px; right:24px; width:370px; max-width:calc(100vw - 32px); height:540px; max-height:calc(100vh - 140px); background:#FFFFFF; border:0.5px solid rgba(26,46,31,0.12); border-radius:12px; box-shadow:0 12px 48px rgba(26,46,31,0.18); z-index:9001; display:none; flex-direction:column; overflow:hidden; font-family:'Inter',sans-serif; }
+  #lph-chat-badge { position:absolute; top:-4px; right:-4px; width:14px; height:14px; background:#E24B4A; border-radius:50%; border:2px solid #FFFFFF; }
+  #lph-chat-window { position:fixed; bottom:96px; right:24px; width:370px; max-width:calc(100vw - 32px); height:540px; max-height:calc(100vh - 140px); background:#FFFFFF; border:0.5px solid rgba(34,36,35,0.12); border-radius:12px; box-shadow:0 12px 48px rgba(34,36,35,0.18); z-index:9001; display:none; flex-direction:column; overflow:hidden; font-family:'Inter',sans-serif; }
   #lph-chat-window.open { display:flex; }
-  #lph-chat-header { background:#E2E9DE; padding:16px 20px; display:flex; align-items:center; justify-content:space-between; border-bottom:0.5px solid rgba(26,46,31,0.08); }
+  #lph-chat-header { background:#F2EFED; padding:16px 20px; display:flex; align-items:center; justify-content:space-between; border-bottom:0.5px solid rgba(34,36,35,0.08); }
   #lph-chat-header-title { font-size:15px; font-weight:700; color:var(--text); display:flex; align-items:center; gap:8px; }
   #lph-chat-header-title::before { content:''; width:8px; height:8px; border-radius:50%; background:#4ADE80; display:inline-block; }
   #lph-chat-header-sub { font-size:11px; color:#8A9E8A; margin-top:2px; }
   #lph-chat-close { background:none; border:none; color:#8A9E8A; font-size:22px; cursor:pointer; line-height:1; padding:4px; }
   #lph-chat-body { flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:12px; }
-  .lph-msg-bot { background:rgba(27,94,59,0.08); border:0.5px solid rgba(27,94,59,0.2); border-radius:10px 10px 10px 2px; padding:12px 14px; font-size:14px; color:var(--text); line-height:1.5; max-width:88%; align-self:flex-start; white-space:pre-wrap; }
-  .lph-msg-user { background:#1B5E3B; border-radius:10px 10px 2px 10px; padding:10px 14px; font-size:14px; color:white; max-width:80%; align-self:flex-end; font-weight:600; white-space:pre-wrap; }
+  .lph-msg-bot { background:rgba(1,114,35,0.08); border:0.5px solid rgba(1,114,35,0.2); border-radius:10px 10px 10px 2px; padding:12px 14px; font-size:14px; color:var(--text); line-height:1.5; max-width:88%; align-self:flex-start; white-space:pre-wrap; }
+  .lph-msg-user { background:#017223; border-radius:10px 10px 2px 10px; padding:10px 14px; font-size:14px; color:white; max-width:80%; align-self:flex-end; font-weight:600; white-space:pre-wrap; }
   .lph-typing { display:flex; gap:4px; padding:14px; align-self:flex-start; }
   .lph-typing span { width:7px; height:7px; border-radius:50%; background:#8A9E8A; animation:lphBlink 1.2s infinite; }
   .lph-typing span:nth-child(2){ animation-delay:0.2s; } .lph-typing span:nth-child(3){ animation-delay:0.4s; }
   @keyframes lphBlink { 0%,60%,100%{opacity:0.3;} 30%{opacity:1;} }
-  #lph-chat-input-wrap { padding:12px; border-top:0.5px solid rgba(26,46,31,0.08); display:flex; gap:8px; }
-  #lph-chat-input { flex:1; background:#E2E9DE; border:0.5px solid rgba(26,46,31,0.15); border-radius:8px; padding:10px 14px; font-size:14px; color:var(--text); outline:none; font-family:'Inter',sans-serif; resize:none; max-height:80px; }
-  #lph-chat-input:focus { border-color:#1B5E3B; }
-  #lph-chat-send { background:#1B5E3B; border:none; border-radius:8px; width:42px; cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  #lph-chat-input-wrap { padding:12px; border-top:0.5px solid rgba(34,36,35,0.08); display:flex; gap:8px; }
+  #lph-chat-input { flex:1; background:#F2EFED; border:0.5px solid rgba(34,36,35,0.15); border-radius:8px; padding:10px 14px; font-size:14px; color:var(--text); outline:none; font-family:'Inter',sans-serif; resize:none; max-height:80px; }
+  #lph-chat-input:focus { border-color:#017223; }
+  #lph-chat-send { background:#017223; border:none; border-radius:8px; width:42px; cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
   #lph-chat-send:disabled { opacity:0.4; cursor:default; }
-  #lph-chat-attach { background:#fff; border:0.5px solid rgba(26,46,31,0.2); border-radius:8px; width:42px; cursor:pointer; display:flex; align-items:center; justify-content:center; color:#1B5E3B; }
+  #lph-chat-attach { background:#fff; border:0.5px solid rgba(34,36,35,0.2); border-radius:8px; width:42px; cursor:pointer; display:flex; align-items:center; justify-content:center; color:#017223; }
   #lph-chat-attach:disabled { opacity:0.4; cursor:default; }
   #lph-chat-attach svg { width:18px; height:18px; }
   .lph-msg-sys { align-self:center; font-size:12px; color:#8A9E8A; text-align:center; max-width:90%; }
@@ -732,14 +754,14 @@
 
 
 <!-- BANDEAU COOKIES RGPD -->
-<div id="lph-cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#E2E9DE;border-top:0.5px solid rgba(26,46,31,0.12);padding:16px 24px;z-index:9500;box-shadow:0 -4px 24px rgba(0,0,0,0.4);">
+<div id="lph-cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#F2EFED;border-top:0.5px solid rgba(34,36,35,0.12);padding:16px 24px;z-index:9500;box-shadow:0 -4px 24px rgba(0,0,0,0.4);">
   <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
-    <div style="flex:1;min-width:280px;font-family:'Inter',sans-serif;font-size:14px;color:#56685A;line-height:1.5;">
+    <div style="flex:1;min-width:280px;font-family:'Inter',sans-serif;font-size:14px;color:#5E5F5B;line-height:1.5;">
       Ce site utilise des cookies de mesure d'audience et publicitaires (Google) pour améliorer votre expérience. Vous pouvez accepter ou refuser. <a href="confidentialite.html" style="color:#4ADE80;text-decoration:underline;">En savoir plus</a>
     </div>
     <div style="display:flex;gap:10px;flex-shrink:0;">
-      <button onclick="lphCookieChoice(false)" style="background:transparent;border:0.5px solid rgba(26,46,31,0.25);color:var(--text);padding:10px 20px;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;border-radius:4px;cursor:pointer;">Refuser</button>
-      <button onclick="lphCookieChoice(true)" style="background:#1B5E3B;border:none;color:white;padding:10px 20px;font-family:'Inter',sans-serif;font-size:14px;font-weight:700;border-radius:4px;cursor:pointer;">Accepter</button>
+      <button onclick="lphCookieChoice(false)" style="background:transparent;border:0.5px solid rgba(34,36,35,0.25);color:var(--text);padding:10px 20px;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;border-radius:4px;cursor:pointer;">Refuser</button>
+      <button onclick="lphCookieChoice(true)" style="background:#017223;border:none;color:white;padding:10px 20px;font-family:'Inter',sans-serif;font-size:14px;font-weight:700;border-radius:4px;cursor:pointer;">Accepter</button>
     </div>
   </div>
 </div>

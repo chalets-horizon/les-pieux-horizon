@@ -26,4 +26,29 @@
     document.body.appendChild(a);
   }
   function inline() {
-    var links =
+    var links = document.querySelectorAll('a[href^="tel:0423330323"].btn-ghost, a[href^="tel:0423330323"].cta-phone, a[href^="tel:0423330323"].q-btn');
+    for (var i = 0; i < links.length; i++) {
+      var t = links[i];
+      if (t.nextElementSibling && t.nextElementSibling.classList.contains('lph-wa-inline')) continue;
+      var w = t.cloneNode(false);
+      w.href = URL; w.target = '_blank'; w.rel = 'noopener';
+      w.classList.add('lph-wa-inline');
+      w.textContent = t.classList.contains('cta-phone') ? 'WhatsApp' : 'Écrire sur WhatsApp';
+      if (!parseFloat(getComputedStyle(t).marginRight)) t.style.marginRight = '12px';
+      t.parentNode.insertBefore(w, t.nextSibling);
+    }
+    ajuster();
+  }
+  // Si le bouton WhatsApp passe à la ligne, il s'aligne à gauche avec un espace au-dessus
+  function ajuster() {
+    var ws = document.querySelectorAll('.lph-wa-inline');
+    for (var i = 0; i < ws.length; i++) {
+      var w = ws[i], t = w.previousElementSibling; if (!t) continue;
+      w.style.marginTop = '';
+      if (w.offsetTop > t.offsetTop + 4) w.style.marginTop = '12px';
+    }
+  }
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(ajuster, 150); });
+  function go() { try { css(); fab(); inline(); } catch (e) {} }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
