@@ -10,7 +10,7 @@
   function css() {
     var s = document.createElement('style');
     s.textContent =
-      '.lph-wa-fab{position:fixed;left:24px;bottom:24px;z-index:9000;display:flex;align-items:center;gap:8px;height:52px;padding:0 18px 0 15px;border-radius:26px;background:#1FA855;color:#fff;font:600 15px/1 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s ease,box-shadow .15s ease}' +
+      '.lph-wa-fab{position:fixed;left:24px;bottom:24px;z-index:9600;display:flex;align-items:center;gap:8px;height:52px;padding:0 18px 0 15px;border-radius:26px;background:#1FA855;color:#fff;font:600 15px/1 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s ease,box-shadow .15s ease}' +
       '.lph-wa-fab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}' +
       '.lph-wa-fab:focus-visible{outline:3px solid #0D1A12;outline-offset:3px}' +
       '@media (max-width:640px){.lph-wa-fab{left:16px;bottom:16px;width:52px;padding:0;justify-content:center}.lph-wa-fab span{display:none}}' +
@@ -49,6 +49,14 @@
     }
   }
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(ajuster, 150); });
-  function go() { try { css(); fab(); inline(); } catch (e) {} }
+  // Le bandeau des cookies (en bas de l'écran) masquait le bouton : tant qu'il est affiché, le bouton se place juste au-dessus
+  function bandeau() {
+    var f = document.querySelector('.lph-wa-fab'); if (!f) return;
+    var b = null, cs = document.querySelectorAll('[onclick*="lphCookieChoice"]');
+    for (var i = 0; i < cs.length && !b; i++) { var e = cs[i]; while (e && e !== document.body) { if (getComputedStyle(e).position === 'fixed') { b = e; break; } e = e.parentElement; } }
+    var visible = b && getComputedStyle(b).display !== 'none' && getComputedStyle(b).visibility !== 'hidden' && b.offsetHeight > 0;
+    f.style.bottom = visible ? (b.offsetHeight + 16) + 'px' : '';
+  }
+  function go() { try { css(); fab(); inline(); bandeau(); var n = 0, it = setInterval(function () { bandeau(); if (++n > 240) clearInterval(it); }, 500); document.addEventListener('click', function () { setTimeout(bandeau, 50); }, true); } catch (e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
